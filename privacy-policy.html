@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>개인정보처리방침 – 타임나우</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans KR", sans-serif;
+      background: #f7f8fa;
+      color: #1a1a2e;
+      line-height: 1.8;
+    }
+
+    header {
+      background: linear-gradient(135deg, #4f6ef7 0%, #7c3aed 100%);
+      color: #fff;
+      padding: 48px 24px 36px;
+      text-align: center;
+    }
+    header .app-icon {
+      font-size: 48px;
+      margin-bottom: 12px;
+    }
+    header h1 {
+      font-size: 1.8rem;
+      font-weight: 700;
+      letter-spacing: -0.5px;
+    }
+    header p {
+      margin-top: 8px;
+      font-size: 0.95rem;
+      opacity: 0.85;
+    }
+
+    .container {
+      max-width: 780px;
+      margin: 40px auto;
+      padding: 0 20px 60px;
+    }
+
+    .card {
+      background: #fff;
+      border-radius: 16px;
+      padding: 36px 40px;
+      margin-bottom: 20px;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+    }
+
+    h2 {
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: #4f6ef7;
+      margin-bottom: 16px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    h2 .num {
+      background: #eef1ff;
+      color: #4f6ef7;
+      border-radius: 50%;
+      width: 28px;
+      height: 28px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.85rem;
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+
+    p { font-size: 0.95rem; color: #333; margin-bottom: 12px; }
+    p:last-child { margin-bottom: 0; }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.9rem;
+      margin-top: 8px;
+    }
+    thead tr {
+      background: #eef1ff;
+    }
+    th {
+      padding: 10px 14px;
+      text-align: left;
+      font-weight: 700;
+      color: #4f6ef7;
+      border-bottom: 2px solid #d8deff;
+    }
+    td {
+      padding: 10px 14px;
+      border-bottom: 1px solid #f0f0f0;
+      vertical-align: top;
+    }
+    tr:last-child td { border-bottom: none; }
+    tr:hover td { background: #fafbff; }
+
+    .badge {
+      display: inline-block;
+      padding: 2px 10px;
+      border-radius: 20px;
+      font-size: 0.78rem;
+      font-weight: 600;
+    }
+    .badge-blue  { background: #e0e7ff; color: #3730a3; }
+    .badge-green { background: #dcfce7; color: #166534; }
+    .badge-red   { background: #fee2e2; color: #991b1b; }
+
+    .highlight-box {
+      background: #fdf4ff;
+      border-left: 4px solid #7c3aed;
+      border-radius: 0 8px 8px 0;
+      padding: 16px 20px;
+      margin: 12px 0;
+      font-size: 0.92rem;
+      color: #4b0082;
+    }
+
+    footer {
+      text-align: center;
+      font-size: 0.82rem;
+      color: #999;
+      margin-top: 40px;
+      padding-bottom: 40px;
+    }
+    footer a { color: #4f6ef7; text-decoration: none; }
+    footer a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="app-icon">⏰</div>
+  <h1>개인정보처리방침</h1>
+  <p>타임나우 (TimeNow) · 최종 업데이트: 2026년 5월 28일</p>
+</header>
+
+<div class="container">
+
+  <!-- 개요 -->
+  <div class="card">
+    <h2><span class="num">0</span> 개요</h2>
+    <p>
+      <strong>타임나우</strong>('이하 '앱')는 심플한 일정 관리 서비스를 제공합니다.
+      본 개인정보처리방침은 앱이 수집하는 정보, 사용 목적, 보관 방법 및
+      이용자의 권리에 대해 설명합니다.
+    </p>
+    <div class="highlight-box">
+      이용자의 개인정보는 서비스 제공에 필요한 최소한의 범위에서만 수집·이용되며,
+      제3자에게 무단으로 제공되지 않습니다.
+    </div>
+  </div>
+
+  <!-- 수집 항목 -->
+  <div class="card">
+    <h2><span class="num">1</span> 수집하는 개인정보 항목</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>수집 항목</th>
+          <th>수집 방법</th>
+          <th>필수 여부</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>이름, 이메일 주소</td>
+          <td>회원가입 / 로그인 시 직접 입력</td>
+          <td><span class="badge badge-red">필수</span></td>
+        </tr>
+        <tr>
+          <td>위치 정보 (GPS)</td>
+          <td>일정 위치 태그 기능 사용 시 기기에서 자동 수집</td>
+          <td><span class="badge badge-blue">선택</span></td>
+        </tr>
+        <tr>
+          <td>카메라 / 사진 (갤러리)</td>
+          <td>일정에 사진 첨부 기능 사용 시 접근 권한 요청</td>
+          <td><span class="badge badge-blue">선택</span></td>
+        </tr>
+        <tr>
+          <td>기기 식별자 (광고 ID)</td>
+          <td>앱 실행 시 자동 수집</td>
+          <td><span class="badge badge-blue">선택</span></td>
+        </tr>
+      </tbody>
+    </table>
+    <p style="margin-top:14px; font-size:0.88rem; color:#666;">
+      * 선택 항목은 이용자가 해당 기능을 사용하지 않으면 수집되지 않습니다.
+    </p>
+  </div>
+
+  <!-- 이용 목적 -->
+  <div class="card">
+    <h2><span class="num">2</span> 개인정보 이용 목적</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>목적</th>
+          <th>사용하는 정보</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>회원 식별 및 서비스 제공</td>
+          <td>이름, 이메일</td>
+        </tr>
+        <tr>
+          <td>일정 위치 태그 및 지도 연동</td>
+          <td>위치 정보</td>
+        </tr>
+        <tr>
+          <td>일정 사진 첨부 기능</td>
+          <td>카메라, 사진</td>
+        </tr>
+        <tr>
+          <td>서비스 개선 및 오류 분석</td>
+          <td>기기 식별자, 앱 사용 로그</td>
+        </tr>
+        <tr>
+          <td>공지사항 및 중요 안내 발송</td>
+          <td>이메일</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- 보관 기간 -->
+  <div class="card">
+    <h2><span class="num">3</span> 개인정보 보관 및 파기</h2>
+    <p>
+      수집된 개인정보는 서비스 이용 기간 동안 보관되며,
+      회원 탈퇴 또는 서비스 종료 시 지체 없이 파기합니다.
+      단, 관련 법령에 따라 일정 기간 보관이 필요한 경우 해당 기간 동안 안전하게 보관 후 파기합니다.
+    </p>
+    <table style="margin-top:12px;">
+      <thead>
+        <tr><th>근거 법령</th><th>보관 항목</th><th>보관 기간</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>전자상거래법</td>
+          <td>계약·청약철회 기록</td>
+          <td>5년</td>
+        </tr>
+        <tr>
+          <td>전자상거래법</td>
+          <td>소비자 불만·분쟁 처리 기록</td>
+          <td>3년</td>
+        </tr>
+        <tr>
+          <td>통신비밀보호법</td>
+          <td>서비스 접속 로그</td>
+          <td>3개월</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- 제3자 제공 -->
+  <div class="card">
+    <h2><span class="num">4</span> 개인정보 제3자 제공</h2>
+    <p>
+      타임나우는 원칙적으로 이용자의 개인정보를 외부에 제공하지 않습니다.
+      단, 아래의 경우는 예외로 합니다.
+    </p>
+    <p>
+      · 이용자가 사전에 동의한 경우<br />
+      · 법령에 의거하거나 수사 목적으로 법령에 정해진 절차에 따라 요청받은 경우
+    </p>
+  </div>
+
+  <!-- 권한 안내 -->
+  <div class="card">
+    <h2><span class="num">5</span> 앱 접근 권한 안내</h2>
+    <table>
+      <thead>
+        <tr><th>권한</th><th>사용 목적</th><th>거부 시</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>📍 위치</td>
+          <td>일정에 장소 자동 태그</td>
+          <td>위치 태그 기능 사용 불가</td>
+        </tr>
+        <tr>
+          <td>📷 카메라</td>
+          <td>일정 사진 직접 촬영</td>
+          <td>사진 촬영 기능 사용 불가</td>
+        </tr>
+        <tr>
+          <td>🖼 사진/미디어</td>
+          <td>갤러리에서 사진 첨부</td>
+          <td>갤러리 첨부 기능 사용 불가</td>
+        </tr>
+      </tbody>
+    </table>
+    <p style="margin-top:14px; font-size:0.88rem; color:#666;">
+      * 선택 권한은 거부해도 핵심 일정 관리 기능을 정상적으로 이용할 수 있습니다.
+    </p>
+  </div>
+
+  <!-- 이용자 권리 -->
+  <div class="card">
+    <h2><span class="num">6</span> 이용자의 권리</h2>
+    <p>이용자는 언제든지 다음의 권리를 행사할 수 있습니다.</p>
+    <p>
+      · 개인정보 열람 및 수정 요청<br />
+      · 개인정보 삭제(회원 탈퇴) 요청<br />
+      · 개인정보 처리 정지 요청<br />
+      · 개인정보 이동 요청
+    </p>
+    <div class="highlight-box">
+      권리 행사는 앱 내 설정 → 계정 관리 메뉴 또는 아래 이메일로 요청하실 수 있습니다.
+    </div>
+  </div>
+
+  <!-- 보안 -->
+  <div class="card">
+    <h2><span class="num">7</span> 개인정보 보호 조치</h2>
+    <p>
+      타임나우는 이용자의 개인정보 보호를 위해 아래와 같은 기술적·관리적 조치를 취하고 있습니다.
+    </p>
+    <p>
+      · 개인정보 암호화 전송 (HTTPS/TLS)<br />
+      · 비밀번호 단방향 암호화 저장<br />
+      · 개인정보 접근 권한 최소화 및 정기 점검<br />
+      · 보안 취약점 정기 점검
+    </p>
+  </div>
+
+  <!-- 문의 -->
+  <div class="card">
+    <h2><span class="num">8</span> 개인정보 보호 책임자 및 문의</h2>
+    <p>개인정보 처리에 관한 문의, 불만 처리, 피해 구제 등의 업무는 아래 담당자에게 연락 주시기 바랍니다.</p>
+    <table>
+      <tbody>
+        <tr><td><strong>서비스명</strong></td><td>타임나우 (TimeNow)</td></tr>
+        <tr><td><strong>이메일</strong></td><td><a href="mailto:thisthat123486@gmail.com">thisthat123486@gmail.com</a></td></tr>
+        <tr><td><strong>처리 기간</strong></td><td>문의 접수 후 영업일 기준 3일 이내</td></tr>
+      </tbody>
+    </table>
+    <p style="margin-top:16px; font-size:0.88rem; color:#666;">
+      개인정보 침해 관련 분쟁 해결, 상담이 필요하신 경우 개인정보분쟁조정위원회
+      (www.kopico.go.kr) 또는 개인정보침해신고센터 (privacy.kisa.or.kr, 국번없이 118)에 도움을 요청하실 수 있습니다.
+    </p>
+  </div>
+
+  <!-- 변경 이력 -->
+  <div class="card">
+    <h2><span class="num">9</span> 개인정보처리방침 변경 이력</h2>
+    <table>
+      <thead><tr><th>버전</th><th>시행일</th><th>주요 변경 내용</th></tr></thead>
+      <tbody>
+        <tr><td>v1.0</td><td>2026. 05. 28</td><td>최초 제정</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+</div>
+
+<footer>
+  <p>© 2026 타임나우 (TimeNow). All rights reserved.</p>
+  <p style="margin-top:6px;"><a href="mailto:thisthat123486@gmail.com">thisthat123486@gmail.com</a></p>
+</footer>
+
+</body>
+</html>
